@@ -1,4 +1,4 @@
-# Insider QA Selenium Automation – POM (Java + TestNG)
+# QA Selenium Automation Task – POM (Java + TestNG)
 
 ## Run
 ```bash
