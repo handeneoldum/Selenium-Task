@@ -1,0 +1,7 @@
+pages/CareersPage.class
+tests/InsiderQATest.class
+pages/JobsListPage.class
+pages/HomePage.class
+pages/BasePage.class
+pages/QualityAssurancePage.class
+base/BaseTest.class

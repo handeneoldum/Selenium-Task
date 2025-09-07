@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Insider QA Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Insider QA Tests(failed)" verbose="0">
+    <classes>
+      <class name="tests.InsiderQATest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="insiderQATask"/>
+        </methods>
+      </class> <!-- tests.InsiderQATest -->
+    </classes>
+  </test> <!-- Insider QA Tests(failed) -->
+</suite> <!-- Failed suite [Insider QA Suite] -->
